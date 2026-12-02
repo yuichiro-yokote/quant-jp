@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:58:58+00:00",
+  "git_commit": "13517a2",
+  "prev_hash": "787f087263a23193b5b7fd4d2b60860b4fa507bb9966fffc0e89e637fd557dc6",
+  "universe": {
+    "n": 500,
+    "file": "universe.csv",
+    "n_priced": 485
+  },
+  "fills": [
+    {
+      "symbol": "5706.T",
+      "side": "sell",
+      "shares": 3.0,
+      "price": 1364.0
+    },
+    {
+      "symbol": "6324.T",
+      "side": "sell",
+      "shares": 2.0,
+      "price": 4668.0
+    },
+    {
+      "symbol": "6525.T",
+      "side": "sell",
+      "shares": 1.0,
+      "price": 5511.0
+    },
+    {
+      "symbol": "6855.T",
+      "side": "sell",
+      "shares": 1.0,
+      "price": 7030.0
+    },
+    {
+      "symbol": "8377.T",
+      "side": "sell",
+      "shares": 2.0,
+      "price": 746.0
+    },
+    {
+      "symbol": "3110.T",
+      "side": "buy",
+      "shares": 3,
+      "price": 2677.0
+    },
+    {
+      "symbol": "3132.T",
+      "side": "buy",
+      "shares": 2,
+      "price": 3348.0
+    },
+    {
+      "symbol": "4062.T",
+      "side": "buy",
+      "shares": 1,
+      "price": 6208.0
+    },
+    {
+      "symbol": "6993.T",
+      "side": "buy",
+      "shares": 20,
+      "price": 55.0
+    },
+    {
+      "symbol": "8366.T",
+      "side": "buy",
+      "shares": 3,
+      "price": 1953.5
+    }
+  ],
+  "positions": {
+    "3110.T": 3.0,
+    "3132.T": 2.0,
+    "4062.T": 1.0,
+    "5801.T": 3.0,
+    "6752.T": 2.0,
+    "6981.T": 1.0,
+    "6993.T": 118.0,
+    "7762.T": 3.0,
+    "8366.T": 3.0,
+    "8377.T": 8.0
+  },
+  "cash": 393.48,
+  "equity": 62691.98,
+  "signal": {
+    "as_of_close": "2026-12-02",
+    "rebalance": false,
+    "strategy": "momentum_12_1",
+    "targets": [
+      "3110.T",
+      "3132.T",
+      "4062.T",
+      "5801.T",
+      "6752.T",
+      "6981.T",
+      "6993.T",
+      "7762.T",
+      "8366.T",
+      "8377.T"
+    ]
+  },
+  "notes": [],
+  "hash": "b71aa289cad99ad9a5f85d29545269bd029bdc05c758e67e7dc331e3e40cb3fa"
+}
