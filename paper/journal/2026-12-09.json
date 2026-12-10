@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-10T00:53:47+00:00",
+  "git_commit": "6b6bb1f",
+  "prev_hash": "aa1578001ddd3267b6e631adfbbf2b2e2d8c3933698860ec98f090a42113292c",
+  "universe": {
+    "n": 500,
+    "file": "universe.csv",
+    "n_priced": 485
+  },
+  "fills": [],
+  "positions": {
+    "3110.T": 3.0,
+    "3132.T": 2.0,
+    "4062.T": 1.0,
+    "5801.T": 3.0,
+    "6752.T": 2.0,
+    "6981.T": 1.0,
+    "6993.T": 118.0,
+    "7762.T": 3.0,
+    "8366.T": 3.0,
+    "8377.T": 8.0
+  },
+  "cash": 393.48,
+  "equity": 60539.68,
+  "signal": {
+    "as_of_close": "2026-12-09",
+    "rebalance": false,
+    "strategy": "momentum_12_1",
+    "targets": [
+      "3110.T",
+      "3132.T",
+      "4062.T",
+      "5801.T",
+      "6752.T",
+      "6981.T",
+      "6993.T",
+      "7762.T",
+      "8366.T",
+      "8377.T"
+    ]
+  },
+  "notes": [],
+  "hash": "d9ea8c30602c248ebc1ecc8cfd622cf2f42fdf3903f47ecec696aacef59fb4cf"
+}
